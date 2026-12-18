@@ -1,0 +1,110 @@
+{
+  "coaches": [
+    {
+      "name": "Angad Bisht",
+      "role": "Founder & Head Coach",
+      "instagram": "@angad_bisht",
+      "altInstagram": "@angadbisht2022",
+      "youtube": "https://www.youtube.com/@AngadBishtMMA",
+      "tapologyUrl": "https://www.tapology.com/fightcenter/fighters/178795-angad-bisht",
+      "division": "Flyweight / Bantamweight",
+      "proRecord": "11-5-0",
+      "highlights": [
+        "Former MFN Flyweight World Champion (MFN 10, SUB vs Mohamed Gamal)",
+        "First fighter in MFN history to win across 3 consecutive weight divisions",
+        "Road to UFC Season 3 Semifinalist (2024 — R1 TKO vs John Dave Almanza; Split Decision vs Dong Hun Choi in Las Vegas)",
+        "Super Fight League (SFL) veteran",
+        "Recent Win: SUB vs Marvin 'Marble' Malunes (Oct 24, 2026 — Pasighat Mimak Night)"
+      ],
+      "upcomingBout": {
+        "event": "Legacy Fighting Championship 3 (LFC-3)",
+        "opponent": "Sumit Kumar",
+        "date": "2027-01-30",
+        "location": "Hyderabad, India",
+        "slot": "Main Event"
+      }
+    },
+    {
+      "name": "Vijay Thakur",
+      "role": "Striking Coach (Boxing & Kickboxing)",
+      "instagram": "@vijaythakur1412",
+      "specialties": [
+        "Advance Batch Boxing",
+        "Advance Batch Kickboxing",
+        "Striking Footwork & Side-Step Counters",
+        "Fight Camp Striking Prep"
+      ]
+    }
+  ],
+  "fighters": [
+    {
+      "name": "Digamber Singh Rawat",
+      "instagram": "@digamber_singh_rawat",
+      "tapologyUrl": "https://www.tapology.com/fightcenter/fighters/340860-digamber-singh-rawat",
+      "division": "Lightweight",
+      "record": "7-0-0 (Pro, Undefeated — 6 TKOs)",
+      "hometown": "Aali Village, Chamoli, Uttarakhand",
+      "titles": ["Reigning MFN Lightweight World Champion"],
+      "upcomingBout": {
+        "event": "Matrix Fight Night 19 (MFN 19)",
+        "opponent": "Rahul 'The Greek God' Thapa",
+        "date": "2027-01-20",
+        "location": "Mumbai, India",
+        "slot": "Lightweight Title Defense"
+      }
+    },
+    {
+      "name": "Aminder Bisht",
+      "instagram": "@aminder_bisht",
+      "division": "Pro MMA",
+      "status": "Active MFN Pro Roster",
+      "upcomingBout": {
+        "event": "Matrix Fight Night 19 (MFN 19)",
+        "date": "2027-01-20",
+        "location": "Mumbai, India"
+      }
+    },
+    {
+      "name": "Riya Thapa",
+      "instagram": "@riyathapa_mma",
+      "division": "Women's Pro MMA",
+      "status": "Active MFN Pro Roster",
+      "upcomingBout": {
+        "event": "Matrix Fight Night 19 (MFN 19)",
+        "opponent": "Jojo Rajkumari",
+        "date": "2027-01-20",
+        "location": "Mumbai, India"
+      }
+    },
+    {
+      "name": "Saurabh Negi",
+      "tapologyUrl": "https://www.tapology.com/fightcenter/fighters/470490-saurabh-negi",
+      "division": "Bantamweight",
+      "record": "1-3-0 (Pro) / 2-0-0 (Am)",
+      "promotions": ["Veswa FC", "Aturto", "Ronin FC", "Warrior's Dream Series"]
+    },
+    {
+      "name": "Nitik Kanswal",
+      "instagram": "@nitikkanswalmma",
+      "division": "MMA",
+      "status": "Active Team Mutant Fighter"
+    },
+    {
+      "name": "Kalil 'Rumble' Cuffe",
+      "tapologyUrl": "https://www.tapology.com/fightcenter/fighters/428766-kalil-cuffe",
+      "division": "Lightweight (USA Affiliate)",
+      "record": "4-0-0 (Amateur)"
+    }
+  ],
+  "amateurAndDevelopmentalSquad": [
+    "Siddharth Thapa",
+    "Amrinder Singh Bisht",
+    "Rohit",
+    "Chandra Shekhar",
+    "Jatin",
+    "Satyam",
+    "Raghvendra",
+    "Nitesh"
+  ],
+  "collectedAt": "2026-12-17"
+}

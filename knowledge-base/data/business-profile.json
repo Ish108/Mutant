@@ -1,0 +1,105 @@
+{
+  "name": "MUTANT MMA & FITNESS ACADEMY",
+  "brandName": "MUTANT MMA DEHRADUN",
+  "foundedYear": 2018,
+  "founder": "Angad Bisht",
+  "tagline": "India's Leading MMA Fight Team — Forged in the Hills of Uttarakhand",
+  "categories": [
+    "Martial arts club",
+    "Fitness center",
+    "Gym"
+  ],
+  "contact": {
+    "phoneDisplay": "+91 92584 30106",
+    "phoneE164": "+919258430106",
+    "whatsappUrl": "https://wa.me/919258430106",
+    "emails": [
+      "mutantmmaacademy@gmail.com",
+      "unorthodoxtraining111@gmail.com"
+    ]
+  },
+  "location": {
+    "facility": "Top Floor, Rana Plaza",
+    "street": "6 No. Puliya, Chakdalanwala, Danda Dharampur, Indraprastha",
+    "city": "Dehradun",
+    "state": "Uttarakhand",
+    "postalCode": "248014",
+    "country": "India",
+    "fullAddress": "Top Floor, Rana Plaza, 6 No. Puliya, Chakdalanwala, Danda Dharampur, Indraprastha, Dehradun, Uttarakhand 248014, India",
+    "coordinates": {
+      "latitude": 30.2978054,
+      "longitude": 78.0697354
+    },
+    "googlePlaceId": "ChIJBXSV-gkpCTkRk_N8GyvhlnE",
+    "googleFeatureId": "0x39092909fa957405:0x7196e12b1b7cf393"
+  },
+  "openingHours": {
+    "timezone": "Asia/Kolkata",
+    "schedule": [
+      { "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "morning": "06:30–11:00", "evening": "16:00–20:30" },
+      { "days": ["Sunday"], "status": "Closed" }
+    ]
+  },
+  "googleBusiness": {
+    "rating": 4.8,
+    "reviewCount": 377,
+    "websiteListed": null,
+    "businessStatus": "operational"
+  },
+  "social": {
+    "instagramMain": {
+      "handle": "@mutantmmacademydehradun",
+      "url": "https://www.instagram.com/mutantmmacademydehradun/",
+      "followers": 32878,
+      "following": 165,
+      "posts": 925,
+      "bio": "𝐈𝐍𝐃𝐈𝐀’𝐒 𝐋𝐄𝐀𝐃𝐈𝐍𝐆 𝐌𝐌𝐀 𝐅𝐈𝐆𝐇𝐓 𝐓𝐄𝐀𝐌\n𝐂𝐎𝐀𝐂𝐇 @angad_bisht \n+91 9258430106📞"
+    },
+    "instagramFightTeam": {
+      "handle": "@mutantmmafightteam",
+      "url": "https://www.instagram.com/mutantmmafightteam/",
+      "followers": 5562,
+      "following": 139,
+      "posts": 778,
+      "bio": "INDIA LEADING MMA FIGHT TEAM \nCollabs and story mentions for fighters\n@mutantmmacademydehradun\nContact:-9258430106"
+    },
+    "facebook": {
+      "url": "https://www.facebook.com/p/Mutant-MMA-academy-dehradun-100064166791452/",
+      "followers": 10576
+    },
+    "youtubeAcademy": "https://youtube.com/@mutantmmaacadmey_",
+    "youtubeFounder": "https://www.youtube.com/@AngadBishtMMA",
+    "tapology": "https://www.tapology.com/gyms/10833-mutant-mma"
+  },
+  "pricing": {
+    "currency": "INR",
+    "plans": [
+      {
+        "name": "3-Month Training Package",
+        "durationMonths": 3,
+        "price": 8500,
+        "effectiveMonthly": 2833,
+        "notes": "Ideal for local beginners and outstation 3-month fight camp athletes."
+      },
+      {
+        "name": "1-Year Membership",
+        "durationMonths": 12,
+        "price": 25000,
+        "effectiveMonthly": 2083,
+        "notes": "Best value for long-term local athletes and dedicated fighters."
+      }
+    ],
+    "policyNotes": "Fees are non-refundable once paid. Walk-in / trial session recommended before committing."
+  },
+  "programs": [
+    "Mixed Martial Arts (MMA) — Level 1, Level 2, Level 3",
+    "Beginners Fundamentals (with Angad Bisht)",
+    "Boxing & Kickboxing / Muay Thai (with Coach Vijay Thakur)",
+    "Brazilian Jiu-Jitsu (BJJ) & Wrestling / Grappling",
+    "Fitness & Self-Defense (All Ages — Men & Women)",
+    "Kids Martial Arts ('Tiniest Warriors')",
+    "Friday Strength & Conditioning + Mountain Conditioning",
+    "Outstation 3-Month Intensive Fight Camps (with nearby PG access)"
+  ],
+  "collectedAt": "2026-12-17"
+}

@@ -1,0 +1,312 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+@import "../design/tokens.css";
+
+@font-face {
+  font-family: "Deltha";
+  src:
+    url("/fonts/Deltha.otf") format("opentype"),
+    url("/fonts/Deltha.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    border-color: var(--border-hairline);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-void);
+    color: var(--fg-hex);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    caret-color: var(--fg-stone);
+    transition: background-color 0.35s ease, color 0.35s ease;
+  }
+
+  ::selection {
+    background-color: var(--fg-hex);
+    color: var(--bg-void);
+  }
+
+  :focus-visible {
+    outline: 1px solid var(--fg-stone);
+    outline-offset: 3px;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-pad);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--fg-stone);
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 400 !important;
+  font-synthesis: none;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.universe-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
+  opacity: 0.04;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+.maplibregl-canvas {
+  outline: none;
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.75);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(2.35);
+    opacity: 0;
+  }
+}
+
+.radar-ping {
+  animation: pulseRing 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* HERO / HUD motion */
+@keyframes strikeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(46%) scaleY(1.45) scaleX(0.9);
+    filter: blur(10px);
+  }
+  60% {
+    opacity: 1;
+    filter: blur(0);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+.strike-letter {
+  opacity: 0;
+  animation: strikeIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes hudIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.hud-in {
+  animation: hudIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) 2.4s both;
+}
+
+@keyframes dotPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.35; transform: scale(1.6); }
+}
+.radar-ping-dot {
+  animation: dotPulse 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .strike-letter, .hud-in, .radar-ping-dot, .radar-ping {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* CINEMATIC SUPERSTAR INTRO ANIMATIONS */
+@keyframes introKickerIn {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+    letter-spacing: 0.28em;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    letter-spacing: 0.46em;
+  }
+}
+.intro-kicker {
+  opacity: 0;
+  animation: introKickerIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.15s forwards;
+}
+
+@keyframes introLineGrow {
+  0% {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+.intro-line {
+  opacity: 0;
+  animation: introLineGrow 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.55s forwards;
+}
+
+@keyframes introSuperstarIn {
+  0% {
+    opacity: 0;
+    transform: scale(1.22) translateY(18px);
+    letter-spacing: 0.24em;
+    filter: blur(16px);
+  }
+  65% {
+    opacity: 1;
+    filter: blur(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+    letter-spacing: 0.08em;
+    filter: blur(0);
+  }
+}
+.intro-superstar {
+  opacity: 0;
+  animation: introSuperstarIn 1.15s cubic-bezier(0.16, 1, 0.3, 1) 0.95s forwards;
+}
+
+@keyframes introFlareSweep {
+  0% {
+    transform: translateX(-60%) skewX(-20deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(460%) skewX(-20deg);
+    opacity: 0;
+  }
+}
+.intro-flare {
+  opacity: 0;
+  animation: introFlareSweep 1.2s ease-in-out 1.45s forwards;
+}
+
+@keyframes introCreditIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.intro-credit {
+  opacity: 0;
+  animation: introCreditIn 0.85s cubic-bezier(0.16, 1, 0.3, 1) 1.65s forwards;
+}
+
+/* LIVING UNIVERSE: TACTILE OCTAGON CLICK RIPPLE & SWIPE TELEMETRY BANNER */
+@keyframes universeClickRipple {
+  0% {
+    width: 14px;
+    height: 14px;
+    opacity: 0.72;
+    transform: translate(-50%, -50%) scale(0.4) rotate(0deg);
+  }
+  100% {
+    width: 112px;
+    height: 112px;
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.25) rotate(22.5deg);
+  }
+}
+
+.universe-click-ripple {
+  border: 1px solid var(--fg-stone);
+  clip-path: polygon(
+    30% 0%, 70% 0%, 100% 30%, 100% 70%,
+    70% 100%, 30% 100%, 0% 70%, 0% 30%
+  );
+  animation: universeClickRipple 0.68s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes swipeBannerPop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 12px);
+  }
+  18% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  80% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -6px);
+  }
+}
+
+.swipe-banner-pop {
+  animation: swipeBannerPop 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* INFINITE UNIVERSE LOOP WARP VEIL (BOTTOM -> HERO ORIGIN) */
+@keyframes universeLoopWarp {
+  0% {
+    opacity: 0;
+  }
+  36% {
+    opacity: 0.96;
+  }
+  52% {
+    opacity: 0.96;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.universe-loop-warp {
+  animation: universeLoopWarp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
