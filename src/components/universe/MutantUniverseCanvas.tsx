@@ -580,8 +580,25 @@ export const MutantUniverseCanvas: React.FC<MutantUniverseCanvasProps> = ({
         pointerInside = false
       }
 
+      const onTouchMove = (ev: TouchEvent) => {
+        if (ev.touches.length !== 1) return
+        const t = ev.touches[0]
+        const rect = container.getBoundingClientRect()
+        const nx = ((t.clientX - rect.left) / rect.width) * 2 - 1
+        const ny = -((t.clientY - rect.top) / rect.height) * 2 + 1
+        prevPointerNdc.set(nx, ny)
+        pointerNdc.set(nx, ny)
+        pointerInside = true
+      }
+
+      const onTouchEnd = () => {
+        pointerInside = false
+      }
+
       window.addEventListener("pointermove", onPointerMove, { passive: true })
       window.addEventListener("pointerdown", onPointerDown, { passive: true })
+      window.addEventListener("touchmove", onTouchMove, { passive: true })
+      window.addEventListener("touchend", onTouchEnd, { passive: true })
       document.addEventListener("mouseleave", onPointerLeave)
 
       const onResize = () => {
@@ -592,11 +609,16 @@ export const MutantUniverseCanvas: React.FC<MutantUniverseCanvasProps> = ({
         camera.updateProjectionMatrix()
         renderer.setSize(w, h)
         const aspect = w / h
-        if (aspect < 0.8) {
-          heroScale = 0.52
-          heroAnchor.set(0.0, 1.85, 0)
-        } else if (aspect < 1.2) {
-          heroScale = 0.66
+        if (w < 640 && aspect < 0.85) {
+          // Portrait Phone (375..430px): centered cleanly below top bar & above hero text
+          heroScale = 0.44
+          heroAnchor.set(0.0, 1.48, 0)
+        } else if (aspect < 0.95) {
+          // Portrait Tablet (768x1024): centered in upper half without clipping header
+          heroScale = 0.46
+          heroAnchor.set(0.0, 1.12, 0)
+        } else if (aspect < 1.25) {
+          heroScale = 0.64
           heroAnchor.set(2.15, 0.05, 0)
         } else {
           heroScale = 0.84
@@ -765,6 +787,8 @@ export const MutantUniverseCanvas: React.FC<MutantUniverseCanvasProps> = ({
         cancelAnimationFrame(rafId)
         window.removeEventListener("pointermove", onPointerMove)
         window.removeEventListener("pointerdown", onPointerDown)
+        window.removeEventListener("touchmove", onTouchMove)
+        window.removeEventListener("touchend", onTouchEnd)
         document.removeEventListener("mouseleave", onPointerLeave)
         window.removeEventListener("resize", onResize)
         logoGeom?.dispose()

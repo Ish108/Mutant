@@ -48,9 +48,9 @@ export const PlatinumFighterCard: React.FC<PlatinumFighterCardProps> = ({
   const modeLabel = mode === "outstation" ? "3-MONTH FIGHT CAMP" : "FREE INTRO TRIAL"
 
   return (
-    <div className="flex flex-col gap-3">
+    <div className="flex min-w-0 w-full flex-col gap-3">
       {/* Finish Switcher */}
-      <div className="flex items-center justify-between gap-2">
+      <div className="flex flex-wrap items-center justify-between gap-2">
         <span
           className="font-mono-tech text-[10px] tracking-[0.2em] uppercase"
           style={{ color: "var(--fg-stone)" }}

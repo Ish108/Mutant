@@ -141,12 +141,59 @@ export const LivingUniverseHUD: React.FC<LivingUniverseHUDProps> = ({
         </button>
       </aside>
 
+      {/* 2B. Mobile & Tablet Compact Bottom Section Navigator Pill (< lg) */}
+      <nav
+        aria-label="Mobile section navigator"
+        data-testid="mobile-section-pill"
+        className="fixed bottom-4 left-1/2 z-30 flex -translate-x-1/2 items-center gap-1.5 border px-2 py-1.5 backdrop-blur-md lg:hidden"
+        style={{
+          borderColor: "var(--border-strong)",
+          backgroundColor: "var(--bg-glass)",
+        }}
+      >
+        <button
+          type="button"
+          data-testid="mobile-prev-btn"
+          onClick={() => onStep(-1)}
+          aria-label="Previous section"
+          className="inline-flex h-8 w-8 items-center justify-center border transition active:scale-95"
+          style={{
+            borderColor: "var(--border-hairline)",
+            color: "var(--fg-hex)",
+          }}
+        >
+          <ChevronLeft className="h-3.5 w-3.5" />
+        </button>
+
+        <div className="font-mono-tech whitespace-nowrap px-2 text-center text-[10px] tracking-[0.16em] uppercase">
+          <span style={{ color: "var(--fg-stone)" }}>
+            {String(activeIdx + 1).padStart(2, "0")}/{String(sections.length).padStart(2, "0")}
+          </span>
+          <span className="mx-1.5 opacity-40">/</span>
+          <span style={{ color: "var(--fg-hex)" }}>{sections[activeIdx]?.label}</span>
+        </div>
+
+        <button
+          type="button"
+          data-testid="mobile-next-btn"
+          onClick={() => onStep(1)}
+          aria-label="Next section"
+          className="inline-flex h-8 w-8 items-center justify-center border transition active:scale-95"
+          style={{
+            borderColor: "var(--border-hairline)",
+            color: "var(--fg-hex)",
+          }}
+        >
+          <ChevronRight className="h-3.5 w-3.5" />
+        </button>
+      </nav>
+
       {/* 3. Brief Swipe Navigation Telemetry Banner */}
       {swipeBanner && (
         <div
           key={swipeBanner.key}
           data-testid="swipe-banner"
-          className="swipe-banner-pop pointer-events-none fixed bottom-6 left-1/2 z-40 -translate-x-1/2 border px-4 py-2 backdrop-blur-md"
+          className="swipe-banner-pop pointer-events-none fixed bottom-16 left-1/2 z-40 -translate-x-1/2 border px-4 py-2 backdrop-blur-md lg:bottom-6"
           style={{
             borderColor: "var(--border-strong)",
             backgroundColor: "var(--bg-glass)",

@@ -517,7 +517,7 @@ export function App() {
          * ============================================================== */}
         <section
           id="origin"
-          className="relative flex min-h-[100svh] w-full flex-col justify-end px-5 pt-24 pb-12 sm:justify-center sm:px-10 lg:px-16"
+          className="relative flex min-h-[100svh] w-full flex-col justify-end px-5 pt-24 pb-20 sm:px-10 lg:justify-center lg:px-16 lg:pb-12"
         >
           <div className="max-w-[520px]">
             <div
@@ -971,7 +971,7 @@ export function App() {
         {/* FOOTER + INFINITE SCROLL LOOP PORTAL BACK TO HERO ORIGIN */}
         <footer
           data-testid="loop-portal"
-          className="relative px-5 pt-10 pb-14 sm:px-10"
+          className="relative px-5 pt-10 pb-24 sm:px-10 lg:pb-14"
         >
           <div
             className="mx-auto max-w-5xl border p-6 backdrop-blur-sm"

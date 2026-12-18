@@ -149,13 +149,13 @@ export const TrialBookingSection: React.FC<TrialBookingSectionProps> = ({
           noValidate
           data-testid="trial-booking-form"
           onSubmit={handleBookingSubmit}
-          className="space-y-5 border p-5 backdrop-blur-md sm:p-6"
+          className="min-w-0 w-full space-y-5 border p-4 backdrop-blur-md sm:p-6"
           style={{
             borderColor: "var(--border-strong)",
             backgroundColor: "var(--bg-glass)",
           }}
         >
-          <div className="grid grid-cols-2 gap-2">
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
             {(
               [
                 { id: "local", title: "Local Dehradun", sub: "Free Trial Session" },
@@ -396,7 +396,7 @@ export const TrialBookingSection: React.FC<TrialBookingSectionProps> = ({
         </form>
 
         {/* Right: Live 3D Interactive Platinum / Diamond Fighter Pass Card + Confirmation */}
-        <div className="space-y-4 lg:sticky lg:top-24">
+        <div className="min-w-0 w-full space-y-4 lg:sticky lg:top-24">
           <PlatinumFighterCard
             fullName={form.fullName}
             phone={form.phone}
